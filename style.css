@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe5e5;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px;
+}
+
+.container .tenor-gif-embed {
+    display: flex;
+    max-width: 200px;
+}
+
+.container .btn {
+    display: flex;
+    gap: 25px;
+}
+
+.btn a {
+    text-decoration: none;
+    color: #111;
+    background: #fff;
+    padding: 10px 25px;
+    border-radius: 8px;
+    box-shadow: 0.5rem 1rem 3rem hsl(0, 0, 0,0.3);
+
+}
+
+/* Estilos para los botones SI y NO */
+.btn a {
+    background-color: #ffb6c1; /* Rosado clarito */
+    color: white;
+    border: none;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 50%; /* Botones redondos */
+    cursor: pointer;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none; /* Para eliminar el subrayado del enlace */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-align: center;
+}
+
+.btn a:hover {
+    background-color: #ff8c94; /* Color más oscuro al hacer hover */
+    transform: scale(1.1); /* Efecto de aumento */
+}
+
+.btn a:active {
+    transform: scale(1); /* Volver al tamaño original cuando se hace clic */
+}
+
+/* Primero, importa una fuente bonita desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+/* Estilos generales */
+body {
+    font-family: 'Pacifico', cursive; /* Tipografía bonita */
+    background-color: #ffe0e6; /* Fondo suave, color claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+/* Estilos para el título */
+h1 {
+    font-size: 36px; /* Tamaño de fuente grande */
+    color: #ff6f61; /* Un color bonito para las letras */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Sombra sutil para el texto */
+    line-height: 1.5;
+    letter-spacing: 2px; /* Espaciado entre las letras */
+}
